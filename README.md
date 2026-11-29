@@ -62,9 +62,11 @@ Tap the voice button on Home or Search (or the mic on the watch) and say what yo
 | "What song is playing?" | Shows and reads out the title and artist |
 | "Show the lyrics", "What's next" | Opens the lyrics or Up next |
 
-On phones with **Gemini Nano** (for example recent Pixel and Galaxy phones), looser wording works too, like
-"put on something chill for running" or "skip this one, I'm bored of it". It runs on the phone: nothing you say
-leaves it. Without Gemini Nano, the commands above still work. Commands are in English.
+On phones with **Gemini Nano** (for example recent Pixel and Galaxy phones), the phone app understands what you say
+with Gemini Nano first, so you don't need the exact words above: "put on something chill for running" or "skip this
+one, I'm bored of it" work too. It runs on the phone: nothing you say leaves it. Where Gemini Nano isn't available, or
+can't make sense of what you said, the app falls back to its built-in commands, so the ones above always work.
+Commands are in English.
 
 ### Your library
 - Songs on your phone are found automatically, or only from the folders you choose.
@@ -89,8 +91,8 @@ leaves it. Without Gemini Nano, the commands above still work. Commands are in E
   search to queue it.
 - **Lyrics** that light up word by word, in time with the music.
 - **What's this song?** from your wrist, with or without the phone.
-- **Voice commands** with the mic on Now Playing or in the menu (see above). With the phone app open, Gemini Nano on the
-  phone understands looser wording for the watch too.
+- **Voice commands** with the mic on Now Playing or in the menu (see above). The watch understands the commands above
+  by itself; while Music is open on the phone's screen, the phone's Gemini Nano helps it with looser wording too.
 - **Beat taps**: feel the beat on your wrist while the phone plays.
 - A **Music tile** with play, pause and skip, and a Music icon on the watch face while music plays.
 - Songs liked on the watch are added to Liked Songs on the phone when it's back in reach.
