@@ -47,6 +47,12 @@ This repository holds the signed release APKs and the update manifest. The app's
 - Liked Songs and your own playlists.
 - **Download for offline**: songs are saved as tagged `.m4a` files with cover and lyrics, so other apps can play them too.
 
+### Share
+- **Share song**: send the song playing (or any song, from its **···** menu) as a link that opens in YouTube Music.
+- **QR codes for playlists**: the QR button on a playlist, album or chart page shows a code friends can scan with their
+  phone camera to open its songs on YouTube, or share the link. No app or account needed on their side.
+- On the watch, **Share song** and **Share as QR code** show the code on your wrist, ready to scan.
+
 ### Voice commands
 Tap the voice button on Home or Search (or the mic on the watch) and say what you want:
 
@@ -80,8 +86,15 @@ Commands are in English.
 ### Watch app (Wear OS)
 - **Plays by itself**: play music on the watch through Bluetooth headphones, with no phone needed. Stream from YouTube
   Music, search, browse For you and today's charts, and read lyrics, over the watch's own internet.
-- **Send to watch**: tap **···** on a song, playlist, album or chart on the phone to keep it on the watch, or **Save to watch**
-  a streamed song there, for when you're offline.
+- **Downloads for offline listening**: download a song, an album or a whole playlist, chart or search to the watch
+  (touch and hold a song, or **Download all** on a list). The watch downloads them itself, or the phone sends them over
+  while the watch controls it; **Send to watch** on the phone does the same. **Menu → Downloads** shows how far they got,
+  how much room your music takes and how much is free.
+- **Old downloads go by themselves**: songs you haven't played for 30, 60 or 90 days are removed, or the least played
+  ones once your music passes a size you choose (1–4 GB), and when the watch runs out of room. Liked songs and songs in
+  Up next always stay.
+- **Ambient & focus**: rain, nature sounds, white noise, focus music, meditation and sleep sounds in one tap, with
+  **Stop after** (15 minutes to 2 hours) that sets the sleep timer as the sound starts. The music fades out gently at the end.
 - **Remote for the phone**: play, pause, skip, like, turn the bezel for volume, tap seek and turn the bezel to move
   through the song, set the sleep timer, browse playlists and Up next.
 - **Play on** switches between phone and watch, and the music moves along at the same spot.
@@ -89,7 +102,8 @@ Commands are in English.
   press and hold to like. A short guide shows them (Menu → Gestures).
 - **Edit Up next**: touch and hold a song to play it next, move it or remove it; touch and hold a song in a playlist or
   search to queue it.
-- **Lyrics** that light up word by word, in time with the music.
+- **Lyrics** that light up word by word, in time with the music. **Always on** keeps them on screen while the song plays,
+  dimmed to the line being sung on black after a few seconds; a touch brings the full screen back.
 - **What's this song?** from your wrist, with or without the phone.
 - **Voice commands** with the mic on Now Playing or in the menu (see above). The watch understands the commands above
   by itself; while Music is open on the phone's screen, the phone's Gemini Nano helps it with looser wording too.
